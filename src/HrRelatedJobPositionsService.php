@@ -37,6 +37,11 @@ class HrRelatedJobPositionsService extends SharpApiClient
                 'sharpapi-hr-related-job-positions.api_job_status_polling_wait',
                 180)
         );
+        $this->setUseCustomInterval(
+            (bool) config(
+                'sharpapi-hr-related-job-positions.api_job_status_use_polling_interval',
+                false)
+        );
         $this->setUserAgent('SharpAPILaravelHrRelatedJobPositions/1.0.0');
     }
 
