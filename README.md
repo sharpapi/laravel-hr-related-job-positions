@@ -244,6 +244,20 @@ Select `sharpapi/laravel-hr-related-job-positions` when Boost lists the packages
 
 ---
 
+## Links
+
+Learn more about the [Related Job Positions Generator API](https://sharpapi.com/en/catalog/ai/hr-tech/related-job-positions-generator) on SharpAPI.com.
+
+Related APIs on SharpAPI.com:
+
+- [Job Positions API](https://sharpapi.com/en/catalog/utility/job-positions-api)
+- [Related Skills Generator API](https://sharpapi.com/en/catalog/ai/hr-tech/related-skills-generator)
+- [Job Description Generator API](https://sharpapi.com/en/catalog/ai/hr-tech/job-description-generator)
+
+SharpAPI is a product of [A2Z WEB PTE. LTD.](https://a2zweb.co/).
+
+---
+
 ## Support & Feedback
 
 For issues or suggestions, please:
